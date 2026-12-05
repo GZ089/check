@@ -1,10 +1,10 @@
 [
   {
     "id": "0481cda6-240a-47f3-a320-8fd53fab3027",
-    "name": "joger  shies ",
+    "name": "importesd joger shoes",
     "category": "Fitness",
     "subCategory": "Yoga Mats",
-    "price": 1588,
+    "price": 2500,
     "stock": 12,
     "description": "Cool Prodycts this is the bvery important ",
     "images": [
@@ -21,6 +21,7 @@
     "color": "black",
     "material": "cotton",
     "tags": [],
-    "featured": true
+    "featured": true,
+    "updatedAt": "2026-12-05T02:17:45.262Z"
   }
 ]
